@@ -55,7 +55,3 @@ Méthodologie OWASP, SecNumacadémie, Pix
 ## Me contacter
 - email : jeremychauvat49000@gmail.com
 - numéro de téléphone : 06 58 74 71 09
-
-## 📫 Me contacter
-- ✉️ ton.email@mail.com
-- 💼 [LinkedIn](https://linkedin.com/in/ton-profil)
