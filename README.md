@@ -2,7 +2,7 @@ Salut, moi c'est Jérémy
 
 Étudiant en Licence Pro Métiers de l'informatique : applications web à l'Université d'Angers, après un BTS SIO option SLAM.
 
-Je recherche un stage de 4 mois durant la période Avril/Juillet 2027, dans le développement web/mobile/applicatif ou en réseau.
+Je recherche un stage de 4 mois durant la période Avril/Juillet 2027, dans le développement web/mobile/applicatif/sql ou en réseau.
 
 ## Technologies
 
