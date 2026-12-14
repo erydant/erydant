@@ -53,6 +53,13 @@ Outils et gestion de projet
 ## Sécurité et certifications
 Méthodologie OWASP, SecNumacadémie, Pix
 
+## Expériences
+- Stage développeur PHP, Leni (mars-avril 2026) : scheduler de jobs, double authentification TOTP sur le back-office d'un CMS, migration de l'éditeur riche CKEditor vers Tiptap
+- Stage développeur web, GRETA-CFA 49 (mai-juillet 2025) : maintenance d'une application web interne PHP/MySQL, réservation intelligente, notifications e-mail
+
+## Projets
+- [Festival CaleSons](https://github.com/erydant/Festival-CaleSons) : plateforme de gestion de festival (API, web Laravel, client lourd C#, mobile Flutter)
+- [CDS 49](https://github.com/erydant/CDS-49) : application C# de gestion d'auto-école (API, web Laravel, client lourd C#, mobile Flutter)
+
 ## Me contacter
 - email : jeremychauvat49000@gmail.com
-- numéro de téléphone : 06 58 74 71 09
