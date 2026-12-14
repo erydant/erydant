@@ -62,4 +62,4 @@ Méthodologie OWASP, SecNumacadémie, Pix
 - [CDS 49](https://github.com/erydant/CDS-49) : application C# de gestion d'auto-école (API, web Laravel, client lourd C#, mobile Flutter)
 
 ## Me contacter
-- email : jeremychauvat49000@gmail.com
+- Email : jeremychauvat49000@gmail.com
